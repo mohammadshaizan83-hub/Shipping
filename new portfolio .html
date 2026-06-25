@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"; integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .navbar{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: rgb(237, 116, 150);
+            border: 1px solid rgb(56, 54, 54);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+        }
+        .navlinks a{
+            text-decoration: none;
+            color: rgb(247, 243, 243);
+            padding: 10px;
+        }
+
+        .btn button{
+            margin-left: 90%;
+            border: none;
+            padding-left: 20px;
+            width: 50px;
+            background-color: rgb(201, 56, 143);
+            border-radius: 10px;
+        }
+        .nameheading{
+            display: flex;
+           
+        }
+       #quick{
+        color: rgb(255, 255, 255);
+       }
+
+       .demo{
+        color: yellow;
+       }
+       .demo1{
+        color: green;
+       }
+
+       .logo{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+       }
+
+       .logo img{
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        object-fit: cover;
+       }
+
+       .searchbar input{
+        margin-right: 50%;
+       }
+
+       .maindemo{
+        display: flex;
+        align-items: center;
+       }
+       .herosection{
+        background: linear-gradient(rgba(252, 152, 152, 0.5), rgba(207, 123, 123, 0.5)), url(new\ back\ img4.jfif);
+        background-size: cover;
+        background-position: center;
+        height: 600px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: left;
+        color: white;
+
+       }
+        .card{
+            border: 5px solid rgb(223, 159, 159);
+            width: 320px;
+            padding: 20;
+            height: 300px;
+            background-color: white(245, 242, 235);
+            align-items: center;
+
+        }
+        .card:hover{
+            transform: scale(1.1);
+        }
+        .hello{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            height: 300px;
+        }
+        .btn1 button{
+            background-color: rgb(246, 159, 214);
+        }
+        .about{
+            align-items: left;
+            top: 500px;
+
+        }
+        .hi{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+           gap: 20px;
+        }
+        .p1{
+            width: 100%;
+            height: 8px;
+            background-color: rgb(230, 173, 173);
+            border-radius: 20px;
+        }
+        .c1{
+            width: 80%;
+            height: 100%;
+             background-color: pink;
+            border-radius: 20px;
+        }
+        .p2{
+            width: 90%;
+            height: 8px;
+            background-color: rgb(234, 173, 173);
+            border-radius: 20px;
+        }
+        .c2{
+             width: 10%;
+            height: 100%;
+             background-color: pink;
+            border-radius: 20px;
+        }
+        .hi2{
+            margin-right: 30px;
+        }
+        .p3{
+            width: 90%px;
+            height: 8px;
+            background-color: rgb(227, 160, 160);
+            border-radius: 20px;
+        }
+        .c3{
+             width: 60%;
+            height: 100%;
+             background-color: pink;
+            border-radius: 20px;
+        }
+        .p4{
+            width: 80%px;
+            height: 8px;
+            background-color: rgb(243, 175, 175);
+            border-radius: 20px;
+        }
+        .c4{
+             width: 70%;
+            height: 100%;
+             background-color: pink;
+            border-radius: 20px;
+        }
+        .p5{
+            width: 40%px;
+            height: 8px;
+            background-color: rgb(235, 229, 229);
+            border-radius: 20px;
+        }
+        .c5{
+             width: 60%;
+            height: 100%;
+             background-color: pink;
+            border-radius: 20px;
+        }
+        .project{
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            height: 1%;
+
+        }
+        .project:hover{
+             transform: scale(1.1);
+        }
+        .lap{
+            border: 1px solid black;
+        }
+        .ecom{
+            border: 1px solid black;
+        }
+        .btn1{
+            background-color: pink;
+            align-items: center;
+           
+        }
+        .education{
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            height: 1%;
+        }
+        .diploma{
+            border: 1px solid black;
+        }
+        .diploma1{
+            border: 1px solid black;
+        }
+        .diploma2{
+            border: 1px solid black;
+        }
+
+    </style>
+</head>
+<body>
+<div class="navbar">
+    <div class="logo">
+        <div class="nameheading">
+            <h1 id="quick">Mohammad Shaizan.</h1>
+        </div>
+    </div>
+
+    <div class="navlinks">
+        <a href="portfolio.html">Home</a>
+        <a href="#about me1">About</a>
+        <a href="#myskills1">Skills</a>
+        <a href="#projects1">Projects</a>
+        <a href="#education1">Education</a>
+        <a href="#contact me1">Contact</a>
+    </div>
+</div>
+
+<div class="herosection">
+   <th>I'm</th>
+   <h1>Mohammad Shaizan</h1>
+   <h1>Frontend Developer</h1>
+   <p>  I build beautiful, responsive and user-friendly</p>
+   <p>websites using HTML, CSS, and Bootstraps.
+   <div class="btn1">
+        <button>Download CV</button>
+        <button>Hire Me</button>
+   </div>
+</div>
+
+
+<h1 align="center" id="about me1">About Me</h1>
+<h1 align="center">Hello! I'm Mohammad Shaizan</h1>
+<div class="hi">
+
+    <div class="img1">
+        <img src="about me img.jpg" height="400px">
+    </div>
+
+    <div class="hi2">
+        <p>I am a student who is interested in technology,</p>
+        <p>software development, and innovative ideas that solve real-life problems.</p>
+        <p>I enjoy learning new skills, working on projects, and exploring modern technologies.</p>
+        <p>Name: Mohammad Shaizan</p>
+        <p>Email:mohammadshaizan@gmail.com</p>
+        <p>From :pimpalgaon raja Buldhana Maharashtra</p>
+        <p>Freelance :Available</p>
+    </div>
+   
+</div>
+
+
+
+    <h1 align="center" id="myskills1">MySkills</h1>
+
+    <div class="hello">
+        <div class="card">
+            <img src="html img 2.png" height="190px" width="100%">
+            <h1>HTML</h1>
+            <div class="p1"> <div class="c1"></div></div>
+        
+        </div> 
+
+        <div class="card">
+            <img src="css img.png" height="190px" width="100%">
+            <h1>CSS</h1>
+            <div class="p2"> <div class="c2"></div></div>
+        
+        </div>
+    
+        <div class="card">
+            <img src="javascricpt img.webp" height="190px" width="100%">
+            <h1>JavaScript</h1>
+            <div class="p3"> <div class="c3"></div></div>
+        
+        </div> 
+
+        
+        <div class="card">
+            <img src="bootstraps image.jfif" height="190px" width="100%">
+            <h1>Bootstraps</h1>
+            <div class="p5"> <div class="c5"></div></div>
+            
+        </div> 
+
+    </div>
+
+
+<h1 align="center" id="projects1">MY PROJECTS</h1>
+    <div class="project">
+        <div class="lap">
+            <img src="laptop.avif" height="190px" width="100%">
+            <h1>Portfolio Website</h1>
+            <p>A personal portfolio website using HTML & CSS.</p>
+            <button class="btn1">
+                View More
+            </button>
+        </div> 
+        <div class="ecom">
+            <img src="e commerce.jfif" height="190px" width="100%">
+            <h1>E-commerce Website</h1>
+            <p>A responsive e-commerce website design.</p>
+            <button class="btn1">
+                View More
+            </button>
+        </div> 
+        <div class="ecom">
+            <img src="Ai projects.avif" height="190px" width="300px">
+            <h1>Ai projects</h1>
+            <p>A Ai projects.</p>
+            <button class="btn1">
+                View More
+            </button>
+        </div> 
+
+    </div>
+
+<h1 align="center" id="education1">Education</h1>
+<div class="education">
+    <div class="diploma">
+        <img src="diploma img.jfif" height="300px" width="400px"
+        <h1 align="center">  Diploma Computer Engineering</h1>
+        <p>Siddhivinayak Technical Campus Shegaon 2024-2027</p>
+    </div>
+    <div class="diploma1">
+        <img src="BE deg.png" height="300px" width="400px"
+        <h1 align="center"> Bachelor's Degree</h1>
+        <p>B.E (Computer Science And Engineering) SSGMC shegaon 2027-2030</p>
+    </div>
+     <div class="diploma2">
+        <img src="ME deg image.jfif" height="300px" width="400px"
+        <h1 align="center"> Master's Degree</h1>
+        <p> M.E (Computer Science And Engineering) Mumbai 2030-2032</p>
+    </div>
+</div>
+<h1 align="center" id="contact me1">Contact Me</h1>
+<div class="contact">
+    <input type="search">
+    <input type="search">
+    <input type="search">
+</div>
+</body>
+</html>
